@@ -1,0 +1,1 @@
+{"scripts":{"dev":"vercel dev","deploy":"vercel --prod"},"dependencies":{},"devDependencies":{"vercel":"latest"}}
